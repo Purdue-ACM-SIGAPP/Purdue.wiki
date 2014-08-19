@@ -13,7 +13,11 @@
 4. On the **Store Listing** page, fill out the form with any details that you would like to include in the play store listing. This includes **screenshots**, **graphic assets**, a **feature graphic**, and an optional **promo video**.
 
 ## Getting the code
-**The rest of this guide assumes that you are using a Mac/Linux. If you are using Windows, please contact** @Purdue-ACM-SIGAPP/purdue-application-team  
+**The rest of this guide assumes that you are using a Mac/Linux. If you are using Windows, please contact** @Purdue-ACM-SIGAPP/purdue-application-team 
+
+1. Open a terminal. If you are on a mac, this can be done by searching with spotlight for the **Terminal** app.
+2. Clone the github repository by running `git clone https://github.com/Purdue-ACM-SIGAPP/Purdue.git`
+3. If you were given a **tag**, **branch**, or **commit** ID to check out for this version, then run `git checkout <tag/commit>` (replace <tag/commit> with the tag, branch, or commit ID)
 
 ## Build the APK
 ## Sign the APK
