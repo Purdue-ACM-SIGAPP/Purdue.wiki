@@ -45,3 +45,9 @@ This example prompts you for passwords for the keystore and key. It then modifie
 `zipalign` ensures that all uncompressed data starts with a particular byte alignment relative to the start of the file, which reduces the amount of RAM consumed by an app.
 
 ## Upload the signed APK
+1. Once you have built and signed the APK file, you are ready to upload it to the [google play developer console](https://play.google.com/apps/publish/)!
+2. Choose the app that you would like to release from the list of applications on the google play developer console.
+3. Click the APK tab on the left side of the page.
+4. Choose the stage that you would like to release the app to (Production, Beta Testing, or Alpha Testing)
+5. Click the blue **Upload your first APK to <stage>** button and choose the APK that you built and **signed**.
+6. Follow the rest of the instructions in the google play developer console.
