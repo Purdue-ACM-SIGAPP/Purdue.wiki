@@ -20,11 +20,7 @@
 3. Clone the github repository by running `git clone https://github.com/Purdue-ACM-SIGAPP/Purdue.git`
 4. If you were given a **tag**, **branch**, or **commit** ID to check out for this version, then run `git checkout <tag/commit>` (replace <tag/commit> with the tag, branch, or commit ID)
 
-## Set up the Android SDK
-1. Download **Android Studio** by clicking the blue button on the right side of https://developer.android.com/sdk/installing/studio.html
-2. Install **Android Studio** by dragging the Android Studio app to your Applications folder.
-3. Launch **Android Studio** from your Applications folder.
-
 ## Build the APK
+
 ## Sign the APK
 ## Upload the signed APK
