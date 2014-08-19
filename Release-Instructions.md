@@ -13,7 +13,7 @@
 4. On the **Store Listing** page, fill out the form with any details that you would like to include in the play store listing. This includes **screenshots**, **graphic assets**, a **feature graphic**, and an optional **promo video**.
 
 ## Getting the code
-**This section assumes that you are using a Mac. If you are using Windows, please contact @ertemplin**
+**This section assumes that you are using a Mac. If you are using Windows, please contact** @ertemplin
 
 ## Build the APK
 ## Sign the APK
