@@ -25,4 +25,18 @@
 2. Run `./gradlew assembleRelease`. When that command has finished executing, an unsigned APK file that will be used for the rest of the steps can be found in `app/build/outputs/apk/app-release-unsigned.apk`
 
 ## Sign the APK
+1. Generate a private key using [keytool](http://docs.oracle.com/javase/6/docs/technotes/tools/solaris/keytool.html). For example:
+
+        $ keytool -genkey -v -keystore my-release-key.keystore -alias alias_name -keyalg RSA -keysize 2048 -validity 10000`
+
+This example prompts you for passwords for the keystore and key, and to provide the Distinguished Name fields for your key. It then generates the keystore as a file called my-release-key.keystore. The keystore contains a single key, valid for 10000 days. The alias is a name that you will use later when signing your app.
+
+2. Sign your app with your private key using [jarsigner](http://docs.oracle.com/javase/6/docs/technotes/tools/windows/jarsigner.html):
+
+        $ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore my-release-key.keystore my_application.apk alias_name
+
+This example prompts you for passwords for the keystore and key. It then modifies the APK in-place to sign it. Note that you can sign an APK multiple times with different keys.
+
+3. 
+
 ## Upload the signed APK
