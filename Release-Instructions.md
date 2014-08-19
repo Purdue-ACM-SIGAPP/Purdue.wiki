@@ -25,6 +25,9 @@
 2. Run `./gradlew assembleRelease`. When that command has finished executing, an unsigned APK file that will be used for the rest of the steps can be found in `app/build/outputs/apk/app-release-unsigned.apk`
 
 ## Sign the APK
+**These steps are extremely important!! Failure to properly sign the released application can allow other developers to impersonate you and potentially release a version of this app that wasn't approved by you to the play store. Also, if you lose the generated private key, it will be impossible for users to update the app without completely uninstalling whatever version of the app they have have installed.**
+
+**IT IS IMPERATIVE THAT YOU KEEP THE GENERATED PRIVATE KEY SECURE AND BACKED UP**
 1. Generate a private key using [keytool](http://docs.oracle.com/javase/6/docs/technotes/tools/solaris/keytool.html). For example:
 
         $ keytool -genkey -v -keystore my-release-key.keystore -alias alias_name -keyalg RSA -keysize 2048 -validity 10000`
