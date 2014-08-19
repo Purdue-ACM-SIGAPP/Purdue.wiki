@@ -16,8 +16,9 @@
 **The rest of this guide assumes that you are using a Mac/Linux. If you are using Windows, please contact** @Purdue-ACM-SIGAPP/purdue-application-team 
 
 1. Open a terminal. If you are on a mac, this can be done by searching with spotlight for the **Terminal** app.
-2. Clone the github repository by running `git clone https://github.com/Purdue-ACM-SIGAPP/Purdue.git`
-3. If you were given a **tag**, **branch**, or **commit** ID to check out for this version, then run `git checkout <tag/commit>` (replace <tag/commit> with the tag, branch, or commit ID)
+2. Use the `cd` command to change to a directory where you would like to store the code for the app. Note: The next step will create a folder called `Purdue` in whatever directory you have used `cd` to enter.
+3. Clone the github repository by running `git clone https://github.com/Purdue-ACM-SIGAPP/Purdue.git`
+4. If you were given a **tag**, **branch**, or **commit** ID to check out for this version, then run `git checkout <tag/commit>` (replace <tag/commit> with the tag, branch, or commit ID)
 
 ## Set up the Android SDK
 1. Download **Android Studio** by clicking the blue button on the right side of https://developer.android.com/sdk/installing/studio.html
