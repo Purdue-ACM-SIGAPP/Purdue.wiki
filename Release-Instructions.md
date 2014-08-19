@@ -21,6 +21,8 @@
 4. If you were given a **tag**, **branch**, or **commit** ID to check out for this version, then run `git checkout <tag/commit>` (replace <tag/commit> with the tag, branch, or commit ID)
 
 ## Build the APK
+1. `cd` into the `Purdue` directory that was created by the git clone command.
+2. Run `./gradlew assembleRelease`. When that command has finished executing, an unsigned APK file that will be used for the rest of the steps can be found in `app/build/outputs/apk/app-release-unsigned.apk`
 
 ## Sign the APK
 ## Upload the signed APK
