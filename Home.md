@@ -1,5 +1,7 @@
 Welcome to the Purdue App wiki!
 
-[Backlog](Backlog)
+[Design Notes](Design)
+
+[Backlogs](Backlog)
 
 [Release Instructions](Release-Instructions)
